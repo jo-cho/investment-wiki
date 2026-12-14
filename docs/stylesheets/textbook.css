@@ -1,0 +1,7 @@
+.tax-demo { padding: 1rem; border: 1px solid var(--md-default-fg-color--lightest); border-radius: .4rem; margin: 1rem 0; }
+.tax-demo label { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin: .5rem 0; }
+.tax-demo input { border: 1px solid var(--md-default-fg-color--light); color: var(--md-default-fg-color); background: var(--md-default-bg-color); padding: .25rem .5rem; border-radius: .2rem; width: 9rem; max-width: 100%; }
+.tax-bar { display: flex; height: 1rem; overflow: hidden; border-radius: .2rem; }
+.tax-bar [data-tax-bar] { background: #c47b24; }
+.tax-bar [data-net-bar] { background: #3976b5; }
+.tax-legend { font-size: .75rem; }

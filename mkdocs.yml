@@ -75,4 +75,8 @@ nav:
   - 학습 도구:
       - 공식 노트: formulas.md
       - 연습문제: questions.md
-      - 참고 자료: references.md
+
+extra_javascript:
+  - javascripts/tax-demo.js
+extra_css:
+  - stylesheets/textbook.css
