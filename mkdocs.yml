@@ -1,0 +1,57 @@
+site_name: 투운사 백과사전
+site_url: https://jo-cho.github.io/investment-wiki/
+repo_url: https://github.com/jo-cho/investment-wiki
+site_description: 투자자산운용사 종합 온라인 교과서
+theme:
+  name: material
+  language: ko
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+  palette:
+    - scheme: default
+      primary: indigo
+      toggle:
+        icon: material/weather-night
+        name: 다크모드
+    - scheme: slate
+      primary: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: 라이트모드
+plugins:
+  - search:
+      lang: [ko, en]
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+nav:
+  - 홈: index.md
+  - "제1과목 · 금융상품 및 세제":
+      - "세제 관련 법규 및 세무전략": subject1/01.md
+      - "금융상품": subject1/02.md
+      - "부동산 관련 상품": subject1/03.md
+  - "제2과목 · 투자운용 및 전략Ⅱ 및 투자분석":
+      - "대안투자운용 및 투자전략": subject2/01.md
+      - "해외증권투자운용 및 투자전략": subject2/02.md
+      - "투자분석기법": subject2/03.md
+      - "리스크관리": subject2/04.md
+  - "제3과목 · 직무윤리 및 법규 / 투자운용 및 전략Ⅰ":
+      - "직무윤리": subject3/01.md
+      - "자본시장법": subject3/02.md
+      - "금융위원회 규정": subject3/03.md
+      - "한국금융투자협회 규정": subject3/04.md
+      - "주식투자운용 및 투자전략": subject3/05.md
+      - "채권투자운용 및 투자전략": subject3/06.md
+      - "파생상품투자운용 및 투자전략": subject3/07.md
+      - "투자운용결과분석": subject3/08.md
+      - "거시경제": subject3/09.md
+      - "분산투자기법": subject3/10.md
+  - 학습 도구:
+      - 공식 노트: formulas.md
+      - 연습문제: questions.md
+      - 참고 자료: references.md
